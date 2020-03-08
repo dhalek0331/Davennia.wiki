@@ -1,0 +1,16 @@
+**Build Command:** alias **b** - preface build commands with b to prevent conflicts
+* **Dig**
+  - I can see dig being an issue (dig in room)
+  - Syntax: _build room name_ shortened to _broom name_ or _b room name_
+* **Tunnel**
+  - I can see tunnel being used as an exit command
+  - Syntax: _build tunnel <etc>_, _b tunnel <etc>_, _b tunnel <etc>_
+  - Alias:  _build exit <etc>_, _b exit <etc>_, _bexit <etc>_
+* **Desc**
+  - Players (and builders) using desc to set their description - or _describe me_, _set description_
+  - Syntax: _build desc <etc>_, _b desc <etc>_, _bdesc <etc>_
+* **Detail**
+* **Zone**
+* **Area**?
+
+Ambient_light?
