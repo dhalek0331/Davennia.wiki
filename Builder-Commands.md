@@ -1,4 +1,5 @@
-**Build Command:** alias **b** - preface build commands with b to prevent conflicts
+## **Build Command:** 
+alias **b** - preface build commands with b to prevent conflicts
 * **Dig**
   - I can see dig being an issue (dig in room)
   - Syntax: _build room name_ shortened to _broom name_ or _b room name_
@@ -13,4 +14,18 @@
 * **Zone**
 * **Area**?
 
-Ambient_light?
+## **Properties:**
+* Inside: 
+  - defaults to False (outside)
+* Ambient_light 
+  - 0 is dark, 
+  - 1 is low, 
+  - 2 is normal 
+  - this leaves door open for day/night 
+* Visibility: 
+  - high
+  - normal
+  - low
+  - none
+
+
