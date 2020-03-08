@@ -15,14 +15,14 @@ alias **b** - preface build commands with b to prevent conflicts
 * **Area**?
 
 ## **Properties:**
-* Inside: 
+* **Inside**: 
   - defaults to False (outside)
-* Ambient_light 
+* **Ambient_light**
   - 0 is dark, 
   - 1 is low, 
   - 2 is normal 
   - this leaves door open for day/night 
-* Visibility: 
+* **Visibility**: 
   - high
   - normal
   - low
