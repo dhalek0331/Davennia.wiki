@@ -24,3 +24,7 @@
 - Details
 - Ambient light
 - Visibility?
+
+**Profanity Filter** - for the faint of heart
+- Either censor words out
+- or substitute (fudge, fork, flippin' etc)
