@@ -1,7 +1,7 @@
 * **Stats** 
   - 80 is average stat
   - 100 is expected starting stat for 4 main stats
-  - Luck will likely be lower
+  - Luck will likely be lower initially
 
 * **Equipment**
   - Commonly available top end equipment gives 0 extra damage
