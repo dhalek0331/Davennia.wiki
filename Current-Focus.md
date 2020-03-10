@@ -2,13 +2,16 @@
   - Setup project on EC2 instance
     - Clone repo, copy settings, run evennia migrate?
     - Or just install it on there, make copy of settings file, delete game folder, clone repo, and copy settings over?
-  - PyCharm integration
+  - ~~PyCharm integration~~
 
 **Commands**:
   - _Details_ command (from tutorialworld)
   - _Describe me_ (or set desc/description?)
   - _Set color off_ option (completely, map colors later)
   - Make sure _look_ highlights details
+  - set command (figure it out at any rate)
+  - builder command (b)
+  - _@name object=New name_ vs _set/name object=New name_
 
 **Room**- get the room inherit going
   - Decide on if I'm going to remove exit objects and make them room attributes
