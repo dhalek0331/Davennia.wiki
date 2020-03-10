@@ -1,10 +1,11 @@
 * **Stats** 
-  - 80 is average stat
-  - 100 is expected starting stat for 4 main stats
+  - 100 is average stat
+  - Expecting 120ish for at least a couple
   - Luck will likely be lower initially
 
 * **Equipment**
   - Commonly available top end equipment gives 0 extra damage
+  - Best gear adds 10, maybe 20%?
   - Lesser gear simply penalizes (maybe severely)
   - 
 * **Skills**
