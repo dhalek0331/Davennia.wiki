@@ -1,4 +1,9 @@
-_03/11/20_:
+### _03/11/20_:
+
+**Commands**:
+- _detail_ command (from tutorialworld)
+- _look_ command (from tutorialworld) to show details
+- setup dirs and cmdsets for general, builder commands
 
 **Project**:
   * Setup project on EC2 instance
@@ -6,7 +11,7 @@ _03/11/20_:
     - Or just install it on there, make copy of settings file, delete game folder, clone repo, and copy settings over?
   * PyCharm integration
 
-_03/07/20:_
+### _03/07/20:_
 * Setup project locally on Windows 10
 * Added to Github
 * Started this Wiki
