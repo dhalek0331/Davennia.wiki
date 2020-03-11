@@ -1,5 +1,5 @@
 **Commands**:
-  - _Details_ command (from tutorialworld)
+  - ~~_Details_ command (from tutorialworld)~~
   - _Describe me_ (or set desc/description?)
   - _Set color off_ option (completely, map colors later)
   - Make sure _look_ highlights details
