@@ -1,3 +1,9 @@
+_03/11/20_:
+**Project**:
+  - Setup project on EC2 instance
+    - Clone repo, copy settings, run evennia migrate?
+    - Or just install it on there, make copy of settings file, delete game folder, clone repo, and copy settings over?
+  - PyCharm integration
 
 _03/27/20:_
 * Setup project locally on Windows 10
