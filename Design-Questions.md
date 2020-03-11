@@ -4,7 +4,7 @@ Builder commands
 - undo command?
 - better editor?
 - **how to add the full list of commands in each subdir automatically**
-- **update commands in-game without reloading server
+- **update commands in-game without reloading server**
 
 Combat 
 - need to make player-skill-based. so riposte into a main attack (clearing cd)
