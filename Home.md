@@ -1,6 +1,6 @@
 Welcome to the Davennia wiki!
 
-Davennia is going to be a fantasy (with a focus on a lot of really bad humor) created using the [Evennia](https://github.com/evennia/evennia/wiki) codebase.  I have a great deal of experience as an admin/lib coder on LPMUDs, although none of it recent, and that will be a major influence as well. One of the most interesting aspects of this is actually reconciling how I'm accustomed to doing things with using this amazing codebase. 
+Davennia is going to be a fantasy (with a focus on a lot of really bad humor, think airplane mixed with chappelle show) created using the [Evennia](https://github.com/evennia/evennia/wiki) codebase.  I have a great deal of experience as an admin/lib coder on LPMUDs, although none of it recent, and that will be a major influence as well. One of the most interesting aspects of this is actually reconciling how I'm accustomed to doing things with using this amazing codebase. 
 
 Some specific things I'm wanting to incorporate:
 * Hack 'n' slash
