@@ -1,3 +1,13 @@
+**General**:
+* Create a builder web page
+  - This page will have all the builder commands to make an item/room
+  - Just add to it as I go through the commands
+  - Ability to save the item to a script 
+  - Zone
+  - Area
+
+_______________________________________________
+
 **Commands**:
   - ~~_Details_ command (from tutorialworld)~~
   - _Describe me_ (or set desc/description?)
