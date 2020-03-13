@@ -3,7 +3,7 @@
   - _Describe me_ (or set desc/description?)
   - _Set color off_ option (completely, map colors later)
   - Make sure _look_ highlights details
-  - _set _command (figure it out at any rate)
+  - _set_ command (figure it out at any rate)
   - _builder_ command (b)
   - _@name object=New name_ vs _set/name object=New name_
 
