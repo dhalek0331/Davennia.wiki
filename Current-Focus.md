@@ -4,7 +4,8 @@
   - _Set color off_ option (completely, map colors later)
   - Make sure _look_ highlights details
   - _set_ command (figure it out at any rate)
-  - _builder_ command (b)
+  - ~~_builder_ command (b)~~
+  - switch builder commands to using @ as a preface
   - _@name object=New name_ vs _set/name object=New name_
 
 **Room**- get the room inherit going
