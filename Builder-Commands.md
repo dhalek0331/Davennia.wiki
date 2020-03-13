@@ -10,7 +10,7 @@ alias **b** - preface build commands with b to prevent conflicts
 * **Desc**
   - Players (and builders) using desc to set their description - or _describe me_, _set description_
   - Syntax: _build desc <etc>_, _b desc <etc>_, _bdesc <etc>_
-* **Detail**
+* **Details** See all details set (or just use ex)
 * **Zone**
 * **Area**?
 
