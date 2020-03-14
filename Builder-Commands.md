@@ -28,5 +28,32 @@ alias **b** - preface build commands with b to prevent conflicts
   - low
   - none
 
-
+## Existing Commands
+* ~~Detail~~
+* ~~Details~~
+* Teleport
+* **SetObjAlias**
+* **ListCmdSets**
+* **Wipe**
+* **SetAttribute**
+* **Name**
+* **Desc**
+* CpAttr
+* MvAttr
+* Copy
+* **Find**
+* **Open**
+* **Link**
+* **UnLink**
+* **Create**
+* **Dig**
+* **Tunnel**
+* **Destroy**
+* Examine
+* **Typeclass**
+* **Lock**
+* Script
+* SetHome
+* **Tag**
+* **Spawn**
 
