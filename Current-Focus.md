@@ -4,11 +4,13 @@
   - Remap colors 
   - Links
     - urls
-    - verbs can be left-clicked?
+    - right click, set target, then left click the skill name? or right-click and select spell
+    - verbs can be left-clicked? use current target as arg maybe
     - npcs can be engaged by left-click (look at them, drop down speech menu?)
     - npcs can be attacked, appraised by right click
     - commands can be executed by left-click, right click shows help file
     - details can be looked at via left-click
+    - corpse can be deconned or looted with right click, looked at with left
 * Create a builder web page
   - This page will have all the builder commands to make an item/room
   - Just add to it as I go through the commands
