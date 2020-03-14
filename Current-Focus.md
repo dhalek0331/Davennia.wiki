@@ -1,4 +1,14 @@
 **General**:
+* Get a start on
+  - Ability to turn off color
+  - Remap colors 
+  - Links
+    - urls
+    - verbs can be left-clicked?
+    - npcs can be engaged by left-click (look at them, drop down speech menu?)
+    - npcs can be attacked, appraised by right click
+    - commands can be executed by left-click, right click shows help file
+    - details can be looked at via left-click
 * Create a builder web page
   - This page will have all the builder commands to make an item/room
   - Just add to it as I go through the commands
