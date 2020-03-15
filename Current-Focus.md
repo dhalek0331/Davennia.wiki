@@ -4,6 +4,7 @@
 * bunch of commands work that way, should work remotely but that's only via dbref
 * tell bill=hi is bad syntax
 * if your inventory (a player or npc) says something you should see it, maybe if someone in env as well
+* names should be have a correct capitalization available to them. save it as an attribute or something
 
 **General**:
 * Get a start on
