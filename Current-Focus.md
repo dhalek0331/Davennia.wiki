@@ -3,6 +3,7 @@
 * ex doesn't ex far objects, should check players first?
 * bunch of commands work that way, should work remotely but that's only via dbref
 * tell bill=hi is bad syntax
+* if your inventory (a player or npc) says something you should see it, maybe if someone in env as well
 
 **General**:
 * Get a start on
