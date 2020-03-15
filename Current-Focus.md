@@ -5,6 +5,9 @@
 * tell bill=hi is bad syntax
 * if your inventory (a player or npc) says something you should see it, maybe if someone in env as well
 * names should be have a correct capitalization available to them. save it as an attribute or something
+  - maybe an alias (all lower case)
+  - and then let them set their preferred capitalization (deShawn, DeShawn)
+  - break their kneecaps irl if they get stupid with it.  DeShAwNDeSanTiAGo and etc
 
 **General**:
 * Get a start on
