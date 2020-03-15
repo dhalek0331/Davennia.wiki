@@ -1,10 +1,11 @@
 ## Right Now:
 
 
-## [Clickable Links](https://github.com/dhalek0331/Davennia/wiki/Clickable-Links) with context menus
-  - right-click for context menu is the tricky part.
-  - Web client (js?)
-  - Mudlet, Mushclient, TinTin are the clients to support
+## Clickable Links with Context Menus
+* See: [Clickable Links](https://github.com/dhalek0331/Davennia/wiki/Clickable-Links)
+* right-click for context menu is the tricky part.
+* Web client (js?)
+* Mudlet, Mushclient, TinTin are the clients to support
 * test command for clickable links
   - |lc |lt |le
   - put command into those automatically
@@ -24,7 +25,7 @@
   - and then let them set their preferred capitalization (deShawn, DeShawn)
   - break their kneecaps irl if they get stupid with it.  DeShAwNDeSanTiAGo and etc
 
-**General**:
+## General
 * Get a start on
   - Ability to turn off color
   - Remap colors 
