@@ -1,3 +1,8 @@
+## Left-click only
+* context menus
+* this is because on mobile devices it takes a long press to do right-click
+* unless another gesture can be implemented
+
 ## test command for (left) clickable links
 * |lc |lt |le
 * put command into those automatically
@@ -6,6 +11,7 @@
 * RC for context menu is the tricky part.
 * Web client (js?)
 * **Mudlet**, **Mushclient**, **TinTin** are the clients to support
+
 ## Rooms
 * LC room's short to look, this should show actions and nouns
   - details, search, listen, smell
