@@ -1,3 +1,12 @@
+## Right Now:
+* test command for clickable links
+  - |lc |lt |le
+  - put command into those automatically
+  - probably do exits with this first
+  - left-click go in a direction, right-click to look in that dir?
+* implement right-click
+  - context menu OR just use as targeting?
+
 ## Issues:
 * goto puts you in inventory
 * ex doesn't ex far objects, should check players first?
