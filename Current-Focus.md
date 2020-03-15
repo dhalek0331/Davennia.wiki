@@ -15,6 +15,8 @@
     - verbs - right brings up help file
     - verbs (dirs) - left executes
     - verbs (dirs) - right looks in that direction
+    - items - looking at them should give verbs usable, click (which?) will use the item
+    - SEARCH - how to implement? maybe special drop down menu for search, climb, dig, etc
 * Create a builder web page
   - This page will have all the builder commands to make an item/room
   - Just add to it as I go through the commands
