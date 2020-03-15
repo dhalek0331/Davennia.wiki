@@ -5,7 +5,7 @@
 ## Clickable Links with context menus
 * RC for context menu is the tricky part.
 * Web client (js?)
-* Mudlet, Mushclient, TinTin are the clients to support
+* **Mudlet**, **Mushclient**, **TinTin** are the clients to support
 ## Rooms
 * LC room's short to look, this should show actions and nouns
   - details, search, listen, smell
