@@ -65,3 +65,6 @@ _______________________________________________
 **Profanity Filter** - for the faint of heart
 - Either censor words out
 - or substitute (fudge, fork, flippin' etc)
+
+## PRs
+* Teleport (go to location, not inventory of characters)
