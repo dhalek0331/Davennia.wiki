@@ -1,4 +1,10 @@
 ## Right Now:
+
+
+## [Clickable Links](https://github.com/dhalek0331/Davennia/wiki/Clickable-Links) with context menus
+  - right-click for context menu is the tricky part.
+  - Web client (js?)
+  - Mudlet, Mushclient, TinTin are the clients to support
 * test command for clickable links
   - |lc |lt |le
   - put command into those automatically
@@ -8,7 +14,7 @@
   - context menu OR just use as targeting?
 
 ## Issues:
-* goto puts you in inventory
+* ~~goto puts you in inventory~~
 * ex doesn't ex far objects, should check players first?
 * bunch of commands work that way, should work remotely but that's only via dbref
 * tell bill=hi is bad syntax
