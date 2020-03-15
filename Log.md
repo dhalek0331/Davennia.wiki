@@ -10,9 +10,9 @@ Most of the work done will show up in the [commits list](https://github.com/dhal
 
 **Project**:
   * Setup project on EC2 instance
-    - Clone repo, copy settings, run evennia migrate?
-    - Or just install it on there, make copy of settings file, delete game folder, clone repo, and copy settings over?
-  * PyCharm integration
+    - Clone repo, copy settings, run evennia migrate
+    - Repo is full mud folder, not just game dir - should fix that
+  * PyCharm setup for project
 
 ### _03/07/20:_
 * Setup project locally on Windows 10
