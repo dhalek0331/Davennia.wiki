@@ -1,5 +1,6 @@
 ## **Build Command:** 
 alias **b** - preface build commands with b to prevent conflicts
+* goin - go into an inventory of a living
 * **Dig**
   - I can see dig being an issue (dig in room)
   - Syntax: _build room name_ shortened to _broom name_ or _b room name_
