@@ -1,3 +1,9 @@
+## Issues:
+* goto puts you in inventory
+* ex doesn't ex far objects, should check players first?
+* bunch of commands work that way, should work remotely but that's only via dbref
+* tell bill=hi is bad syntax
+
 **General**:
 * Get a start on
   - Ability to turn off color
