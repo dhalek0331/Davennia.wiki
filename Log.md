@@ -1,3 +1,6 @@
+### Commits
+Most of the work done will show up in the [commits list](https://github.com/dhalek0331/Davennia/commits/master).
+
 ### _03/11/20_:
 
 **Commands**:
