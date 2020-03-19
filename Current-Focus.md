@@ -51,11 +51,6 @@
   - Ability to save the item to a script 
   - Zone
   - Area
-* Command tracking
-  - Lump all exit commands under movement
-  - track eval of each
-  - Down the road can crunch and display data
-
 _______________________________________________
 
 **Commands**:
@@ -67,6 +62,10 @@ _______________________________________________
   - ~~_builder_ command (b)~~
   - switch builder commands to using @ as a preface
   - _@name object=New name_ vs _set/name object=New name_
+* Command tracking
+  - Lump all exit commands under movement
+  - track eval of each
+  - Down the road can crunch and display data
 
 **Room**- get the room inherit going
   - Decide on if I'm going to remove exit objects and make them room attributes
