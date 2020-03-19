@@ -14,10 +14,21 @@
 * Outside/Inside
 * Underground
 * Underwater?
+* Color for short/exits
+* sounds
+* smells
 
 
 ## Room
-ambient_light
+* ambient_light
+* short
+* long
+* exits
+  * hidden exit
+  * unblockable exit
+  * monster - list, gear/loot for them
+  * door/lock
+  * visibility (to next room)
 
 ## Misc Properties
 Figure out names for these and stick with them, some require extra settings, some should be attributes
