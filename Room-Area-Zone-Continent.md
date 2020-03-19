@@ -1,12 +1,12 @@
 ## Continent
-* Pk default
-* RP?
+* Pk off by default
+* RP? off by default
 * Resource modifier
   - +/- modifier - bonus to resource occurrence, regen, resources per node
 
 ## Zone
 * Creator (mostly for zones that have multiple areas from multiple creators)
-* Entrance coordinates (or leave blank)
+* Entrance coordinates (or leave blank), useful if there are underground zones esp
 
 ## Area
 * Approval settings
