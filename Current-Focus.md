@@ -51,6 +51,10 @@
   - Ability to save the item to a script 
   - Zone
   - Area
+* Command tracking
+  - Lump all exit commands under movement
+  - track eval of each
+  - Down the road can crunch and display data
 
 _______________________________________________
 
