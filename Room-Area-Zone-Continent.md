@@ -44,3 +44,4 @@ Figure out names for these and stick with them, some require extra settings, som
 * heal room (healing bonus?)
 * mana room (mana regen bonus?)
 * has trap (requires of course parameters for a trap)
+* no fly zone / can fly
